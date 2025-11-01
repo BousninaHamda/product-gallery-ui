@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3‑Card Product Gallery — Light / Dark with Hover & Fade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Product Gallery</h1>
+          <div class="subtitle">
+            3 product cards with hover effects, theme toggle and fade-in
+            animations
+          </div>
+        </div>
+        <div class="toggle" role="group" aria-label="Theme toggle">
+          <span style="font-size: 13px">🌞</span>
+          <button
+            id="theme-toggle"
+            aria-pressed="false"
+            aria-label="Toggle light or dark theme"
+          >
+            <span class="knob" aria-hidden="true"></span>
+          </button>
+          <span style="font-size: 13px">🌙</span>
+        </div>
+      </header>
+
+      <main class="gallery" id="gallery">
+        <!-- Card 1 -->
+        <article class="card fade-in" data-index="0" tabindex="0">
+          <div class="media">
+            <span class="badge">New</span>
+            <!-- Inline SVG placeholder image -->
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'><rect width='100%' height='100%' fill='%23002259'/><g fill='%23fff' opacity='0.08'><rect x='40' y='40' width='720' height='370' rx='20'/></g><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='Arial' font-size='36'>Product A</text></svg>"
+              alt="Product A image"
+            />
+          </div>
+          <div class="info">
+            <div class="title">Aurora Headphones</div>
+            <div class="desc">
+              Over-ear wireless headphones with active noise cancellation and
+              30-hour battery life.
+            </div>
+            <div class="price">$129</div>
+          </div>
+
+          <div class="overlay" aria-hidden="true">
+            <div style="display: flex; flex-direction: column">
+              <div style="font-weight: 700; color: var(--muted)">
+                Aurora Headphones
+              </div>
+              <div style="font-size: 12px; color: var(--muted); opacity: 0.8">
+                Free shipping • 2-year warranty
+              </div>
+            </div>
+            <button class="btn primary">Buy</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card fade-in" data-index="1" tabindex="0">
+          <div class="media">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'><rect width='100%' height='100%' fill='%23005f73'/><g fill='%23fff' opacity='0.06'><rect x='40' y='40' width='720' height='370' rx='20'/></g><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='Arial' font-size='36'>Product B</text></svg>"
+              alt="Product B image"
+            />
+          </div>
+          <div class="info">
+            <div class="title">Nimble Smartwatch</div>
+            <div class="desc">
+              Lightweight fitness smartwatch with heart-rate monitoring and
+              sleep tracking.
+            </div>
+            <div class="price">$89</div>
+          </div>
+
+          <div class="overlay" aria-hidden="true">
+            <div style="display: flex; flex-direction: column">
+              <div style="font-weight: 700; color: var(--muted)">
+                Nimble Smartwatch
+              </div>
+              <div style="font-size: 12px; color: var(--muted); opacity: 0.8">
+                Water-resistant • Quick charge
+              </div>
+            </div>
+            <button class="btn primary">Buy</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card fade-in" data-index="2" tabindex="0">
+          <div class="media">
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'><rect width='100%' height='100%' fill='%23007a3a'/><g fill='%23fff' opacity='0.06'><rect x='40' y='40' width='720' height='370' rx='20'/></g><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='Arial' font-size='36'>Product C</text></svg>"
+              alt="Product C image"
+            />
+          </div>
+          <div class="info">
+            <div class="title">Orbit Bluetooth Speaker</div>
+            <div class="desc">
+              Portable speaker with deep bass, 12-hour playtime and quick
+              pairing.
+            </div>
+            <div class="price">$59</div>
+          </div>
+
+          <div class="overlay" aria-hidden="true">
+            <div style="display: flex; flex-direction: column">
+              <div style="font-weight: 700; color: var(--muted)">
+                Orbit Speaker
+              </div>
+              <div style="font-size: 12px; color: var(--muted); opacity: 0.8">
+                Compact • Stereo sound
+              </div>
+            </div>
+            <button class="btn primary">Buy</button>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
